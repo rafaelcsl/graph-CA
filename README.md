@@ -32,7 +32,7 @@ It should be noted that Matroid-CA requires more than one hour per PEGASE MS, an
 
 If you use this code or data, please cite:
 
-R. C. Soares Lima, M. B. Do Coutto Filho, J. C. Stacchini de Souza, and F. Protti, "Graph-CA: Source code and data," Zenodo, 2026, doi: 10.5281/zenodo.24916417.
+`R. C. Soares Lima, M. B. Do Coutto Filho, J. C. Stacchini de Souza, and F. Protti, "Graph-CA: Source code and data," Zenodo, 2026, doi: 10.5281/zenodo.24916417`.
 
 ## License
 
