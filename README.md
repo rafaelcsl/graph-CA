@@ -1,8 +1,6 @@
 # Graph-CA
 
-Source code and data of the paper On the Limits of Power-System Observability: A Structural Approach to Identifying Critical Measurements and Measurement Sets, submitted to the Journal of Modern Power Systems and Clean Energy. 
-Graph-CA identifies the critical measurements (C1s), critical pairs (C2s), and critical sets (Csets) of a measuring system (MS) by a purely topological approach. 
-The numerical (Cov-CA) and topological (Matroid-CA) baselines adopted in the paper are also provided.
+Source code and data of the paper On the Limits of Power-System Observability: A Structural Approach to Identifying Critical Measurements and Measurement Sets, submitted to the Journal of Modern Power Systems and Clean Energy. Graph-CA identifies the critical measurements (C1s), critical pairs (C2s), and critical sets (Csets) of a measuring system (MS) by a purely topological approach. The numerical (Cov-CA) and topological (Matroid-CA) baselines adopted in the paper are also provided.
 
 ## Contents
 
@@ -33,5 +31,9 @@ It should be noted that Matroid-CA requires more than one hour per PEGASE MS, an
 ## Citation
 
 ```
-[]
+[To be added upon publication.]
 ```
+
+## License
+
+MIT License. See `LICENSE`.
