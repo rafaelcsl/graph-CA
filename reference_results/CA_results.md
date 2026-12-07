@@ -1,0 +1,89 @@
+## Reference results
+
+Criticalities identified in each MS, where k is the number of cuts used to generate the MS and m/(n−1) is its redundancy.
+
+| Grid | MS | k | m | Flows | Injections | m/(n−1) | C1s | C2s | Csets |
+|---|---|---:|---:|---:|---:|---:|---:|---:|---:|
+| IEEE 118-bus | `ieee-118-bus_k0_rf16_comp1_fl155_inj18` | 0 | 173 | 155 | 18 | 1.48 | 26 | 63 | 25 |
+| IEEE 118-bus | `ieee-118-bus_k0_rf22_comp1_fl170_inj25` | 0 | 195 | 170 | 25 | 1.67 | 20 | 41 | 23 |
+| IEEE 118-bus | `ieee-118-bus_k0_rf27_comp1_fl182_inj31` | 0 | 213 | 182 | 31 | 1.82 | 12 | 35 | 19 |
+| IEEE 118-bus | `ieee-118-bus_k0_rf32_comp1_fl194_inj37` | 0 | 231 | 194 | 37 | 1.97 | 3 | 34 | 21 |
+| IEEE 118-bus | `ieee-118-bus_k1_rf16_comp2_fl153_inj19` | 1 | 172 | 153 | 19 | 1.47 | 33 | 54 | 23 |
+| IEEE 118-bus | `ieee-118-bus_k1_rf22_comp2_fl168_inj26` | 1 | 194 | 168 | 26 | 1.66 | 14 | 54 | 20 |
+| IEEE 118-bus | `ieee-118-bus_k1_rf27_comp2_fl178_inj32` | 1 | 210 | 178 | 32 | 1.79 | 13 | 43 | 23 |
+| IEEE 118-bus | `ieee-118-bus_k1_rf32_comp2_fl187_inj38` | 1 | 225 | 187 | 38 | 1.92 | 9 | 31 | 22 |
+| IEEE 118-bus | `ieee-118-bus_k2_rf16_comp3_fl149_inj20` | 2 | 169 | 149 | 20 | 1.44 | 26 | 110 | 25 |
+| IEEE 118-bus | `ieee-118-bus_k2_rf22_comp3_fl165_inj27` | 2 | 192 | 165 | 27 | 1.64 | 17 | 32 | 24 |
+| IEEE 118-bus | `ieee-118-bus_k2_rf27_comp3_fl176_inj33` | 2 | 209 | 176 | 33 | 1.79 | 12 | 27 | 16 |
+| IEEE 118-bus | `ieee-118-bus_k2_rf32_comp3_fl188_inj39` | 2 | 227 | 188 | 39 | 1.94 | 9 | 31 | 21 |
+| IEEE 118-bus | `ieee-118-bus_k3_rf16_comp4_fl149_inj21` | 3 | 170 | 149 | 21 | 1.45 | 24 | 51 | 26 |
+| IEEE 118-bus | `ieee-118-bus_k3_rf22_comp4_fl161_inj28` | 3 | 189 | 161 | 28 | 1.62 | 22 | 55 | 20 |
+| IEEE 118-bus | `ieee-118-bus_k3_rf27_comp4_fl172_inj34` | 3 | 206 | 172 | 34 | 1.76 | 10 | 44 | 23 |
+| IEEE 118-bus | `ieee-118-bus_k3_rf32_comp4_fl188_inj39` | 3 | 227 | 188 | 39 | 1.94 | 5 | 45 | 23 |
+| IEEE 118-bus | `ieee-118-bus_k5_rf16_comp6_fl144_inj23` | 5 | 167 | 144 | 23 | 1.43 | 33 | 62 | 26 |
+| IEEE 118-bus | `ieee-118-bus_k5_rf22_comp6_fl158_inj29` | 5 | 187 | 158 | 29 | 1.60 | 12 | 66 | 25 |
+| IEEE 118-bus | `ieee-118-bus_k5_rf27_comp6_fl168_inj35` | 5 | 203 | 168 | 35 | 1.74 | 11 | 40 | 22 |
+| IEEE 118-bus | `ieee-118-bus_k5_rf32_comp6_fl173_inj41` | 5 | 214 | 173 | 41 | 1.83 | 8 | 21 | 17 |
+| IEEE 300-bus | `ieee-300-bus_k0_rf17_comp1_fl387_inj51` | 0 | 438 | 387 | 51 | 1.46 | 84 | 153 | 69 |
+| IEEE 300-bus | `ieee-300-bus_k0_rf23_comp1_fl418_inj69` | 0 | 487 | 418 | 69 | 1.63 | 39 | 147 | 82 |
+| IEEE 300-bus | `ieee-300-bus_k0_rf28_comp1_fl444_inj84` | 0 | 528 | 444 | 84 | 1.77 | 60 | 115 | 53 |
+| IEEE 300-bus | `ieee-300-bus_k0_rf34_comp1_fl475_inj102` | 0 | 577 | 475 | 102 | 1.93 | 24 | 89 | 56 |
+| IEEE 300-bus | `ieee-300-bus_k1_rf17_comp2_fl385_inj51` | 1 | 436 | 385 | 51 | 1.46 | 103 | 161 | 57 |
+| IEEE 300-bus | `ieee-300-bus_k1_rf23_comp2_fl415_inj69` | 1 | 484 | 415 | 69 | 1.62 | 43 | 142 | 73 |
+| IEEE 300-bus | `ieee-300-bus_k1_rf28_comp2_fl441_inj84` | 1 | 525 | 441 | 84 | 1.76 | 39 | 89 | 69 |
+| IEEE 300-bus | `ieee-300-bus_k1_rf34_comp2_fl472_inj102` | 1 | 574 | 472 | 102 | 1.92 | 23 | 135 | 55 |
+| IEEE 300-bus | `ieee-300-bus_k2_rf17_comp3_fl382_inj52` | 2 | 434 | 382 | 52 | 1.45 | 94 | 134 | 63 |
+| IEEE 300-bus | `ieee-300-bus_k2_rf23_comp3_fl409_inj70` | 2 | 479 | 409 | 70 | 1.60 | 52 | 127 | 71 |
+| IEEE 300-bus | `ieee-300-bus_k2_rf28_comp3_fl437_inj85` | 2 | 522 | 437 | 85 | 1.75 | 45 | 148 | 62 |
+| IEEE 300-bus | `ieee-300-bus_k2_rf34_comp3_fl467_inj103` | 2 | 570 | 467 | 103 | 1.91 | 33 | 74 | 55 |
+| IEEE 300-bus | `ieee-300-bus_k3_rf17_comp4_fl378_inj53` | 3 | 431 | 378 | 53 | 1.44 | 75 | 162 | 81 |
+| IEEE 300-bus | `ieee-300-bus_k3_rf23_comp4_fl409_inj71` | 3 | 480 | 409 | 71 | 1.61 | 53 | 128 | 71 |
+| IEEE 300-bus | `ieee-300-bus_k3_rf28_comp4_fl436_inj86` | 3 | 522 | 436 | 86 | 1.75 | 48 | 93 | 58 |
+| IEEE 300-bus | `ieee-300-bus_k3_rf34_comp4_fl463_inj103` | 3 | 566 | 463 | 103 | 1.89 | 38 | 106 | 53 |
+| IEEE 300-bus | `ieee-300-bus_k5_rf17_comp6_fl375_inj55` | 5 | 430 | 375 | 55 | 1.44 | 100 | 170 | 68 |
+| IEEE 300-bus | `ieee-300-bus_k5_rf23_comp6_fl406_inj72` | 5 | 478 | 406 | 72 | 1.60 | 78 | 100 | 66 |
+| IEEE 300-bus | `ieee-300-bus_k5_rf28_comp6_fl425_inj87` | 5 | 512 | 425 | 87 | 1.71 | 49 | 102 | 52 |
+| IEEE 300-bus | `ieee-300-bus_k5_rf34_comp6_fl457_inj105` | 5 | 562 | 457 | 105 | 1.88 | 28 | 98 | 59 |
+| Polish 2,383-bus | `polish_network_2383_bus_k0_rf19_comp1_fl3026_inj452` | 0 | 3,478 | 3,026 | 452 | 1.46 | 598 | 1,390 | 536 |
+| Polish 2,383-bus | `polish_network_2383_bus_k0_rf26_comp1_fl3263_inj619` | 0 | 3,882 | 3,263 | 619 | 1.63 | 397 | 1,058 | 564 |
+| Polish 2,383-bus | `polish_network_2383_bus_k0_rf32_comp1_fl3466_inj762` | 0 | 4,228 | 3,466 | 762 | 1.77 | 299 | 821 | 460 |
+| Polish 2,383-bus | `polish_network_2383_bus_k0_rf38_comp1_fl3670_inj905` | 0 | 4,575 | 3,670 | 905 | 1.92 | 220 | 632 | 424 |
+| Polish 2,383-bus | `polish_network_2383_bus_k1_rf19_comp2_fl3023_inj453` | 1 | 3,476 | 3,023 | 453 | 1.46 | 607 | 1,386 | 532 |
+| Polish 2,383-bus | `polish_network_2383_bus_k1_rf26_comp2_fl3260_inj620` | 1 | 3,880 | 3,260 | 620 | 1.63 | 395 | 1,140 | 517 |
+| Polish 2,383-bus | `polish_network_2383_bus_k1_rf32_comp2_fl3464_inj763` | 1 | 4,227 | 3,464 | 763 | 1.77 | 261 | 838 | 505 |
+| Polish 2,383-bus | `polish_network_2383_bus_k1_rf38_comp2_fl3668_inj906` | 1 | 4,574 | 3,668 | 906 | 1.92 | 194 | 588 | 433 |
+| Polish 2,383-bus | `polish_network_2383_bus_k2_rf19_comp3_fl3022_inj454` | 2 | 3,476 | 3,022 | 454 | 1.46 | 579 | 1,501 | 540 |
+| Polish 2,383-bus | `polish_network_2383_bus_k2_rf26_comp3_fl3257_inj621` | 2 | 3,878 | 3,257 | 621 | 1.63 | 374 | 1,039 | 530 |
+| Polish 2,383-bus | `polish_network_2383_bus_k2_rf32_comp3_fl3462_inj763` | 2 | 4,225 | 3,462 | 763 | 1.77 | 302 | 737 | 455 |
+| Polish 2,383-bus | `polish_network_2383_bus_k2_rf38_comp3_fl3659_inj906` | 2 | 4,565 | 3,659 | 906 | 1.92 | 192 | 638 | 436 |
+| Polish 2,383-bus | `polish_network_2383_bus_k3_rf19_comp4_fl3021_inj455` | 3 | 3,476 | 3,021 | 455 | 1.46 | 586 | 1,459 | 529 |
+| Polish 2,383-bus | `polish_network_2383_bus_k3_rf26_comp4_fl3255_inj621` | 3 | 3,876 | 3,255 | 621 | 1.63 | 384 | 1,064 | 541 |
+| Polish 2,383-bus | `polish_network_2383_bus_k3_rf32_comp4_fl3459_inj764` | 3 | 4,223 | 3,459 | 764 | 1.77 | 277 | 882 | 508 |
+| Polish 2,383-bus | `polish_network_2383_bus_k3_rf38_comp4_fl3663_inj907` | 3 | 4,570 | 3,663 | 907 | 1.92 | 186 | 630 | 446 |
+| Polish 2,383-bus | `polish_network_2383_bus_k5_rf19_comp6_fl3006_inj456` | 5 | 3,462 | 3,006 | 456 | 1.45 | 635 | 1,377 | 534 |
+| Polish 2,383-bus | `polish_network_2383_bus_k5_rf26_comp6_fl3249_inj623` | 5 | 3,872 | 3,249 | 623 | 1.63 | 417 | 1,063 | 559 |
+| Polish 2,383-bus | `polish_network_2383_bus_k5_rf32_comp6_fl3450_inj765` | 5 | 4,215 | 3,450 | 765 | 1.77 | 284 | 815 | 489 |
+| Polish 2,383-bus | `polish_network_2383_bus_k5_rf38_comp6_fl3652_inj908` | 5 | 4,560 | 3,652 | 908 | 1.91 | 200 | 607 | 441 |
+| PEGASE 9,241-bus | `case_9241_bus_k0_rf15_comp1_fl12116_inj1386` | 0 | 13,502 | 12,116 | 1,386 | 1.46 | 2,627 | 5,462 | 1,970 |
+| PEGASE 9,241-bus | `case_9241_bus_k0_rf20_comp1_fl13074_inj1848` | 0 | 14,922 | 13,074 | 1,848 | 1.61 | 1,854 | 4,492 | 2,001 |
+| PEGASE 9,241-bus | `case_9241_bus_k0_rf25_comp1_fl14033_inj2310` | 0 | 16,343 | 14,033 | 2,310 | 1.77 | 1,417 | 3,422 | 1,881 |
+| PEGASE 9,241-bus | `case_9241_bus_k0_rf30_comp1_fl14992_inj2772` | 0 | 17,764 | 14,992 | 2,772 | 1.92 | 1,029 | 2,846 | 1,707 |
+| PEGASE 9,241-bus | `case_9241_bus_k1_rf15_comp2_fl12114_inj1387` | 1 | 13,501 | 12,114 | 1,387 | 1.46 | 2,748 | 5,029 | 1,914 |
+| PEGASE 9,241-bus | `case_9241_bus_k1_rf20_comp2_fl13070_inj1849` | 1 | 14,919 | 13,070 | 1,849 | 1.61 | 1,900 | 4,333 | 1,967 |
+| PEGASE 9,241-bus | `case_9241_bus_k1_rf25_comp2_fl14026_inj2311` | 1 | 16,337 | 14,026 | 2,311 | 1.77 | 1,339 | 3,556 | 1,917 |
+| PEGASE 9,241-bus | `case_9241_bus_k1_rf30_comp2_fl14981_inj2773` | 1 | 17,754 | 14,981 | 2,773 | 1.92 | 1,010 | 2,868 | 1,778 |
+| PEGASE 9,241-bus | `case_9241_bus_k2_rf15_comp3_fl12112_inj1387` | 2 | 13,499 | 12,112 | 1,387 | 1.46 | 2,665 | 5,111 | 1,945 |
+| PEGASE 9,241-bus | `case_9241_bus_k2_rf20_comp3_fl13066_inj1849` | 2 | 14,915 | 13,066 | 1,849 | 1.61 | 1,901 | 4,401 | 2,008 |
+| PEGASE 9,241-bus | `case_9241_bus_k2_rf25_comp3_fl14020_inj2311` | 2 | 16,331 | 14,020 | 2,311 | 1.77 | 1,408 | 3,599 | 1,860 |
+| PEGASE 9,241-bus | `case_9241_bus_k2_rf30_comp3_fl14982_inj2773` | 2 | 17,755 | 14,982 | 2,773 | 1.92 | 971 | 2,861 | 1,742 |
+| PEGASE 9,241-bus | `case_9241_bus_k3_rf15_comp4_fl12107_inj1388` | 3 | 13,495 | 12,107 | 1,388 | 1.46 | 2,666 | 5,011 | 1,958 |
+| PEGASE 9,241-bus | `case_9241_bus_k3_rf20_comp4_fl13069_inj1850` | 3 | 14,919 | 13,069 | 1,850 | 1.61 | 1,887 | 4,269 | 1,936 |
+| PEGASE 9,241-bus | `case_9241_bus_k3_rf25_comp4_fl14025_inj2312` | 3 | 16,337 | 14,025 | 2,312 | 1.77 | 1,365 | 3,413 | 1,910 |
+| PEGASE 9,241-bus | `case_9241_bus_k3_rf30_comp4_fl14984_inj2774` | 3 | 17,758 | 14,984 | 2,774 | 1.92 | 975 | 2,747 | 1,680 |
+| PEGASE 9,241-bus | `case_9241_bus_k5_rf15_comp6_fl12107_inj1390` | 5 | 13,497 | 12,107 | 1,390 | 1.46 | 2,571 | 5,667 | 1,970 |
+| PEGASE 9,241-bus | `case_9241_bus_k5_rf20_comp6_fl13061_inj1852` | 5 | 14,913 | 13,061 | 1,852 | 1.61 | 1,885 | 4,745 | 2,002 |
+| PEGASE 9,241-bus | `case_9241_bus_k5_rf25_comp6_fl14014_inj2314` | 5 | 16,328 | 14,014 | 2,314 | 1.77 | 1,420 | 3,518 | 1,908 |
+| PEGASE 9,241-bus | `case_9241_bus_k5_rf30_comp6_fl14974_inj2775` | 5 | 17,749 | 14,974 | 2,775 | 1.92 | 990 | 2,980 | 1,823 |
+| **Total** | | | | | | | **43,442** | **103,407** | **49,573** |
+
+The same data are available in [`reference_results/summary.csv`](reference_results/summary.csv), and the C1s and Csets of each MS are stored in `reference_results/<grid>/<ms>.json`.
